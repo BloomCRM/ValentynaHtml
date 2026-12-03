@@ -7,7 +7,7 @@ namespace ValentynaWeb.Pages;
 public static class BookingLink
 {
     private const string Fallback =
-        "https://w.wlaunch.net/i/bf6cc32e-8bcc-11ef-9c30-2dc04baaba8b/b/bf6dd4b3-8bcc-11ef-9c30-2dc04baaba8b/r";
+        "https://w.wlaunch.net/i/valentyna_perukarnia?src=4_googlemaps";
 
     public static string From(IConfiguration config)
     {
